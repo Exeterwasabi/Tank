@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Armor Archive",
+  "description": "世界各國主力戰車（MBT）科幻戰術 HUD 機體資料庫、裝甲與火力雷達對比、以及彈道穿深模擬系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
